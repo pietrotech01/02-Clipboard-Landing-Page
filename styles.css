@@ -1,0 +1,313 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Fonts */
+
+* {
+  font-family: "Bai Jamjuree";
+}
+
+h1 {
+  font-size: 32px;
+  font-weight: 500;
+}
+
+h2 {
+  font-size: 28px;
+  line-height: 125%;
+  font-weight: 450;
+}
+
+h3 {
+  font-size: 24px;
+  line-height: 125%;
+  font-weight: 450;
+}
+
+p {
+  color: #4c545c;
+  font-weight: 300;
+}
+
+/* Main CSS */
+.bg-image {
+  background-image: url(images/bg-header-mobile.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 363px;
+}
+
+.root-container {
+  min-height: 99vh;
+  position: relative;
+  top: -220px;
+}
+
+.contents-container {
+  width: 85%;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo {
+  width: 125px;
+  height: 125px;
+}
+
+header h1 {
+  margin-top: 64px;
+}
+
+header p {
+  margin-top: 16px;
+}
+
+.download-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 56px;
+  align-items: center;
+}
+
+button {
+  border: none;
+  background: none;
+  padding: 10px 40px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.ios {
+  background-color: #26bba4;
+  color: white;
+  border-radius: 28px;
+}
+
+.ios:hover {
+  background-color: #5dccbb;
+}
+
+.mac {
+  background-color: #6174ff;
+  color: white;
+  border-radius: 28px;
+}
+
+.mac:hover {
+  background-color: #8897ff;
+}
+
+.snippets {
+  margin-top: 150px;
+  text-align: center;
+}
+
+.snippets p {
+  margin-top: 16px;
+}
+
+.computer {
+  width: 100%;
+  margin: 72px 0px;
+}
+
+.search-sync-history {
+  display: flex;
+  flex-direction: column;
+  gap: 56px;
+}
+
+.access-clipboard {
+  margin-top: 150px;
+  text-align: center;
+}
+
+.clipboard-text p {
+  margin-top: 16px;
+}
+
+.devices {
+  width: 100%;
+  margin: 72px 0px;
+}
+
+.supercharge {
+  text-align: center;
+}
+
+.supercharge-text p {
+  margin-top: 16px;
+}
+
+.blacklists-snippets-preview {
+  margin: 88px 0px;
+}
+
+.blacklists-snippets-preview img {
+  margin-bottom: 40px;
+}
+
+.blacklists-snippets-preview p {
+  margin-top: 16px;
+}
+
+.snippets-bottom,
+.preview {
+  margin: 64px 0px;
+}
+
+.company-icons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 56px;
+  margin: 140px 0px;
+}
+
+.company-icons img:nth-of-type(5) {
+  height: 30px;
+}
+
+.clipboard-bottom {
+  text-align: center;
+  margin: 150px 0px;
+}
+
+.clipboard-bottom-text p {
+  margin-top: 16px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+  background-color: #f5f7f7;
+}
+
+footer > img {
+  width: 55px;
+  height: 55px;
+  margin: 40px 0px;
+}
+
+.footer-menu ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.footer-menu li:hover {
+  color: #26bba4;
+  cursor: pointer;
+}
+
+.social-media-icons {
+  display: flex;
+  gap: 40px;
+}
+
+.social-media-icons img:hover {
+  background-color: #26bba4;
+}
+
+@media (min-width: 550px) {
+  .contents-container {
+    max-width: 620px;
+  }
+
+  .download-buttons {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .search-sync-history {
+    max-width: 350px;
+    margin: 0 auto;
+  }
+
+  .blacklists-snippets-preview {
+    max-width: 350px;
+    margin: 88px auto;
+  }
+
+  .clipboard-bottom-text {
+    max-width: 580px;
+    margin: 16px auto;
+  }
+}
+
+@media (min-width: 1000px) {
+  .bg-image {
+    background-image: url(images/bg-header-desktop.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 363px;
+  }
+
+  .computer-and-text {
+    position: relative;
+  }
+
+  .computer-and-text img {
+    position: relative;
+    left: -500px;
+  }
+
+  .search-sync-history {
+    position: absolute;
+    top: 120px;
+    right: 0px;
+    text-align: left;
+  }
+
+  .blacklists-snippets-preview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90vw;
+    max-width: 1100px;
+  }
+
+  .blacklists-snippets-preview > div {
+    flex-basis: 350px;
+  }
+
+  .company-icons {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90vw;
+    max-width: 1100px;
+  }
+
+  footer {
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100vw;
+  }
+
+  .footer-menu ul {
+    flex-direction: row;
+  }
+}
